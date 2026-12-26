@@ -81,7 +81,7 @@ chmod +x ./gradlew
 ## GitHub Actions (Node 24)
 
 Workflow находится в `.github/workflows/build-apk.yml`:
-- Включён флаг `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true` и обновлены версии action-модулей (`@v5`) для работы на **Node.js 24**.
+- Включён флаг `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true` и обновлены action-модули (`checkout@v5`, `setup-java@v5`, `upload-artifact@v6`) с нативной поддержкой **Node.js 24**.
 - Автоматически восстанавливает `debug.keystore` из `debug.keystore.base64` (или создаёт временный debug-ключ, если файл отсутствует).
 - Собирает `app-debug.apk` и загружает его в артефакты GitHub Actions.
 - При наличии секретов `KEYSTORE_BASE64`, `STORE_PASSWORD`, `KEY_PASSWORD` дополнительно собирает и выкладывает подписанный `app-release.apk`.

@@ -74,7 +74,7 @@ jobs:
         run: ./gradlew :app:assembleDebug --no-daemon
 
       - name: Upload Debug APK artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: A9-Camera-DCBEELINEKZ-debug-apk
           path: app/build/outputs/apk/debug/*.apk
@@ -101,7 +101,7 @@ jobs:
 
       - name: Upload Release APK artifact
         if: steps.release_build.outputs.built == 'true'
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: A9-Camera-DCBEELINEKZ-release-apk
           path: app/build/outputs/apk/release/*.apk
