@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">A9 Камера</string>
+    <string name="nav_cameras">Камеры</string>
+    <string name="nav_discover">Поиск</string>
+    <string name="nav_gallery">Галерея</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="cd_camera_preview">Предпросмотр камеры</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_add_camera">Добавить камеру</string>
+    <string name="cd_snapshot">Сделать снимок</string>
+    <string name="cd_record">Запись серии кадров</string>
+    <string name="cd_ir_led">Ночное видение (ИК-подсветка)</string>
+    <string name="cd_status_led">Индикаторный светодиод</string>
+    <string name="cd_flip">Отразить и повернуть кадр</string>
+    <string name="cd_fullscreen">На весь экран</string>
+    <string name="cd_reboot">Перезагрузить камеру</string>
+    <string name="cd_reconnect">Переподключить поток</string>
+    <string name="cd_motion">Локальный детектор движения</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="cd_delete">Удалить</string>
+    <string name="cd_share">Поделиться</string>
+    <string name="cd_edit">Редактировать</string>
+    <string name="cd_zoom_reset">Сбросить масштаб</string>
+    <string name="cd_console">Консоль команд протокола</string>
+    <string name="cd_wifi_settings">Открыть настройки Wi-Fi</string>
+</resources>

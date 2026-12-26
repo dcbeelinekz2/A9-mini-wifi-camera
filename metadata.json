@@ -1,0 +1,6 @@
+{
+  "name": "A9 Камера",
+  "description": "Локальное управление мини-камерами A9 (V720/Naxclow, Little Stars AP, PPPP LAN, HTTP MJPEG): живой поток, ИК-подсветка, поворот, индикатор, детектор движения и галерея снимков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
